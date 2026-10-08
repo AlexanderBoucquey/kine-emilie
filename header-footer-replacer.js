@@ -10,6 +10,7 @@ document.addEventListener("DOMContentLoaded", function() {
         .then(response => response.text())
         .then(data => {
             document.getElementById('footer-placeholder').innerHTML = data;
+            document.getElementById('copyright-year').textContent = new Date().getFullYear();
         });
 
 });
