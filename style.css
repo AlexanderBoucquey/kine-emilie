@@ -251,6 +251,26 @@ a.specialisatie-item:hover .specialisatie-link {
     object-fit: cover;
 }
 
+/* Info & Tarieven: bolletjes gelijk met de linkerrand van titels en tekst */
+.tekst-lijst {
+    list-style: none;
+}
+.tekst-lijst li {
+    position: relative;
+    padding-left: 20px;
+}
+.tekst-lijst li::before {
+    content: '';
+    position: absolute;
+    top: 0.8em; /* midden van de eerste regel (line-height 1.6) */
+    left: 0;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: currentColor;
+    transform: translateY(-50%);
+}
+
 /* Contact Pagina */
 .contact-grid {
     display: grid;
