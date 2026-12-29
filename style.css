@@ -169,8 +169,9 @@ a.specialisatie-item:hover .specialisatie-link {
 }
 #over .over-text { flex: 1; text-align: left; }
 #over .over-image { flex: 1; text-align: center; }
-#over .over-met-foto { display: flex; align-items: center; gap: 50px; width: 100%; }
-#over .over-met-foto .over-image { flex: 0 0 350px; }
+#over .over-met-foto { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 50px; width: 100%; }
+#over .over-met-foto h2 { flex: 0 0 100%; }
+#over .over-met-foto .over-image { flex: 0 0 350px; margin-top: 6px; /* gelijk met de bovenkant van de tekst */ }
 #over .over-image img { display: block; width: 100%; max-width: 350px; height: auto; margin: 0 auto; border-radius: 10px; }
 
 /* Behandelingen Pagina */
@@ -341,10 +342,16 @@ a.specialisatie-item:hover .specialisatie-link {
     }
     #over .over-met-foto {
         flex-direction: column;
+        flex-wrap: nowrap;
+    }
+    #over .over-met-foto h2 {
+        flex: none;
+        width: 100%;
     }
     #over .over-met-foto .over-image {
         flex: none;
         width: 100%;
+        margin-top: 40px;
     }
     .praktijk-grid {
         grid-template-columns: 1fr 1fr;
